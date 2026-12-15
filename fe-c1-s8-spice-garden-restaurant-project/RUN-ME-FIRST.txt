@@ -1,0 +1,12 @@
+SPICE GARDEN RESTAURANT - HTML + CSS VERSION
+
+This project uses HTML and CSS only. No JavaScript files or script blocks are included.
+
+1. Extract this ZIP file.
+2. Open the extracted project folder in VS Code.
+3. Open Index.html in your browser, or use VS Code Live Server.
+4. Keep the images folder beside Index.html. Do not move it separately.
+
+Note: Buttons/forms that require server-side processing (such as ordering, booking,
+contact submission or newsletter signup) are visual front-end elements only.
+They cannot submit/store data without JavaScript or a backend.
